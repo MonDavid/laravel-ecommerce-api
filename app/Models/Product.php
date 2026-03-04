@@ -19,6 +19,7 @@ class Product extends Model
         'supplier_id',
         'is_active',
         'is_featured',
+        'stripe_price_id',
     ];
 
     public function category()

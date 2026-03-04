@@ -22,6 +22,7 @@ return new class extends Migration
             $table->foreignId('supplier_id')->nullable()->constrained()->nullOnDelete();
             $table->boolean('is_active')->default(true);
             $table->boolean('is_featured')->default(false);
+            $table->string('stripe_price_id')->nullable()->index();
             $table->timestamps();
         });
     }
